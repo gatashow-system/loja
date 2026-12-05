@@ -1,0 +1,26 @@
+{
+ "versao": "2",
+ "extensao": "2",
+ "data": "2026-12-05",
+ "formulario": false,
+ "notas": [
+  "Recebimento antecipado total ou parcial, com saldo a receber, filtro \"A receber\" e livro de recebimentos.",
+  "Resumo da OS (clique na OS em Serviços, Orçamentos e Entregas) com cupom de 58 mm para baixar em PDF ou imprimir, também ao finalizar o cadastro.",
+  "Vários serviços na mesma peça ficam sob uma só peça (lista, resumo, cupom e Painel).",
+  "Clientes: demonstrativo por período ou de todo o histórico (Tudo), com PDF.",
+  "Estoque: importar XML de NF-e/NFC-e, baixar e importar planilha de Excel (itens existentes são atualizados).",
+  "Colaboradores: somente o administrador cadastra e vê; ficha completa, observações e demonstrativo com indicadores.",
+  "Orçamentos reestruturados, Financeiro por dia/semana/mês e pesquisa mais rápida com muitas ordens de serviço.",
+  "Extensão do Chrome V2: avisa quando há nova versão do sistema (este aviso)."
+ ],
+ "downloads": [
+  {
+   "nome": "Extensão do Chrome (zip)",
+   "arquivo": "atualizacao/GataShow-Extensao-Chrome.zip"
+  },
+  {
+   "nome": "Manual de atualização (PDF)",
+   "arquivo": "atualizacao/GataShow-Manual-Atualizacao.pdf"
+  }
+ ]
+}
