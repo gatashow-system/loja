@@ -1,17 +1,15 @@
 {
- "versao": "2",
- "extensao": "2",
- "data": "2026-12-05",
+ "versao": "3",
+ "extensao": "3",
+ "data": "2026-12-08",
  "formulario": false,
  "notas": [
-  "Recebimento antecipado total ou parcial, com saldo a receber, filtro \"A receber\" e livro de recebimentos.",
-  "Resumo da OS (clique na OS em Serviços, Orçamentos e Entregas) com cupom de 58 mm para baixar em PDF ou imprimir, também ao finalizar o cadastro.",
-  "Vários serviços na mesma peça ficam sob uma só peça (lista, resumo, cupom e Painel).",
-  "Clientes: demonstrativo por período ou de todo o histórico (Tudo), com PDF.",
-  "Estoque: importar XML de NF-e/NFC-e, baixar e importar planilha de Excel (itens existentes são atualizados).",
-  "Colaboradores: somente o administrador cadastra e vê; ficha completa, observações e demonstrativo com indicadores.",
-  "Orçamentos reestruturados, Financeiro por dia/semana/mês e pesquisa mais rápida com muitas ordens de serviço.",
-  "Extensão do Chrome V2: avisa quando há nova versão do sistema (este aviso)."
+  "Emissão de NFS-e pelo sistema: a extensão preenche e emite a nota no Emissor Nacional, fecha a aba e grava o número na OS (menu do perfil > Emissão de nota fiscal).",
+  "Configuração da nota: atividade e NBS permitidas pelos CNAEs, código de tributação nacional com descrição, descrição padrão ou \"Usar informações da OS\", emissão automática ou conferida.",
+  "Cliente sem endereço: a nota sai sem \"Informar endereço\" (opcional para pessoa física).",
+  "Guia do MEI (DAS) pelo sistema: a extensão entra no PGMEI, gera e baixa o PDF; \"Consultar débitos\" permite escolher vários meses e a data de pagamento.",
+  "A extensão pede duas permissões novas (site da Receita e scripts): aprove no Chrome se solicitado.",
+  "Mantidos: recebimento antecipado, resumo e cupom da OS, demonstrativos, Estoque, Orçamentos e Financeiro."
  ],
  "downloads": [
   {
