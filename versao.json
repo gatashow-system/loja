@@ -1,19 +1,15 @@
 {
- "versao": "4",
- "extensao": "4",
- "data": "2026-12-09",
+ "versao": "5",
+ "extensao": "5",
+ "data": "2026-12-11",
  "formulario": false,
  "notas": [
-  "Atendimento na hora: ao cadastrar, o sistema pergunta qual colaborador executa (se houver mais de um trabalhando); o serviço em execução é pausado e só volta depois de todos os atendimentos na hora.",
-  "Fila de atendimento: nova opção \"Indicar colaborador\".",
-  "Aba Serviços: indicadores clicáveis como filtro, filtro por data de recebimento da roupa, sub-aba própria de Entregas atrasadas (Atrasadas passa a mostrar só execução atrasada).",
-  "Cadastro de serviços e peças: editar nome (atualiza todas as OS), unificar duplicados e aviso de duplicidade.",
-  "Desempenho: gráfico de tempo médio por serviço.",
-  "Configurações do sistema (menu do perfil): taxas da maquininha, cupom de 58 ou 80 mm, avisos de vencimento de contas e download da extensão atualizada.",
-  "F5 mantém o login e a aba atual.",
-  "Mensagem automática \"Lembrete de retirada\" criada sozinha: notificações de roupas prontas com entrega atrasada aparecem na aba WhatsApp.",
-  "Aviso de atualização da extensão feito pelo sistema, com download e orientações; planilha de backup só no modo Gerenciador.",
-  "Atualize também a extensão do Chrome (nova versão 4)."
+  "Janela da OS gerada no cadastro e Resumo da OS com Concluir, Receber e Entregar (nessa ordem) e botão Fechar; retomar serviço concluído por engano.",
+  "Clicar em uma OS em qualquer tela abre o Resumo; botão Entregar na aba Serviços; botão Limpar filtros em Serviços, Orçamentos e Clientes.",
+  "Estoque: + Acrescentar, − Diminuir e Atualizar contagem por item, com data, e tabela de consumo de insumos por reposição (6 meses, média e custo).",
+  "Financeiro: nova sub-aba Compras do mês (gastos variáveis por categoria, com editar, unificar e grupo do DRE); entram no DRE, no Livro Caixa e no resultado.",
+  "Taxas da maquininha ficam só em Configurações do sistema, com taxa única de débito e crédito quando não há bandeira cadastrada.",
+  "Atualize também a extensão do Chrome (nova versão 5)."
  ],
  "downloads": [
   {
