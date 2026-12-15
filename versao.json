@@ -1,15 +1,16 @@
 {
- "versao": "5",
- "extensao": "5",
- "data": "2026-12-11",
+ "versao": "6",
+ "extensao": "6",
+ "data": "2026-12-14",
  "formulario": false,
  "notas": [
-  "Janela da OS gerada no cadastro e Resumo da OS com Concluir, Receber e Entregar (nessa ordem) e botão Fechar; retomar serviço concluído por engano.",
-  "Clicar em uma OS em qualquer tela abre o Resumo; botão Entregar na aba Serviços; botão Limpar filtros em Serviços, Orçamentos e Clientes.",
-  "Estoque: + Acrescentar, − Diminuir e Atualizar contagem por item, com data, e tabela de consumo de insumos por reposição (6 meses, média e custo).",
-  "Financeiro: nova sub-aba Compras do mês (gastos variáveis por categoria, com editar, unificar e grupo do DRE); entram no DRE, no Livro Caixa e no resultado.",
-  "Taxas da maquininha ficam só em Configurações do sistema, com taxa única de débito e crédito quando não há bandeira cadastrada.",
-  "Atualize também a extensão do Chrome (nova versão 5)."
+  "Recebimentos automáticos: o sistema lê os pagamentos da maquininha (Mercado Pago, PagBank), do Pix da conta (Open Finance) e de arquivos CSV/OFX, liga cada um à OS pelo valor e horário e dá baixa com a taxa real; o que tiver dúvida vai para \"A conferir\". Usa um servidor de pagamentos separado (pasta apps-script-pagamentos); o do formulário e QR Code não muda.",
+  "Painel: clicar nas entregas atrasadas abre a Agenda no dia, destacando os atrasados. A aba Entregas agora se chama Agenda e segue a ordem da Fila.",
+  "Indicador Entrada (roupa recebida na loja) e Recebido (somente com pagamento em dinheiro recebido).",
+  "Desempenho: tempo médio por serviço, por colaborador e geral (ignora serviços abaixo de 5 min ou concluídos só no dia seguinte) e indicadores de concluídos no prazo.",
+  "Serviços: indicador Concluídas no prazo, filtro por data de entrada ou de entrega, e Imprimir relação (simples ou completa, em folha ou no formato do cupom) também em Agenda, Fila e Envios automáticos aguardando.",
+  "Orçamentos: botão WhatsApp corrigido e nova opção Enviar orçamento em PDF.",
+  "Atualize também a extensão do Chrome (nova versão 6)."
  ],
  "downloads": [
   {
